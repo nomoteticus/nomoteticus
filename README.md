@@ -1,6 +1,6 @@
 ### Who am I?
 
-I'm a data scientist who measures what people think and do, so that the products, policies, and organizations built for them can actually serve them. For 15 years I've turned messy human data into evidence people can act on: survey answers and their paradata, product logs, backend logs, news articles and comments, Reddit threads, open-ended feedback, LLM prompts and outputs, bike-share and weather feeds, and official statistics. I started in academic and public opinion research, then spent five years as a quantitative researcher at Google. I like problems where the data is noisy, the question matters, and the answer comes with an honest confidence interval.
+I'm a data scientist who measures what people think and do, so that the products, policies, and organizations built for them can actually serve them. For 15 years I've turned messy human data into evidence people can act on: survey answers and their paradata, product logs, backend logs, news articles and comments, Reddit threads, open-ended feedback, LLM prompts and outputs, bike-share and weather feeds, and official statistics. I started in academic and public opinion research, running surveys and doing computational social science, then spent five years as a quantitative researcher at Google. I like problems where the data is noisy, the question matters, and the answer comes with an honest confidence interval.
 
 ---
 
